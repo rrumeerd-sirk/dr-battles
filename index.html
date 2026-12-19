@@ -12,8 +12,8 @@
   <script>
     // Register Service Worker for COOP/COEP headers - MUST be before game loads
     if ('serviceWorker' in navigator) {
-      const swUrl = '/teste/sw.js';
-      const scope = '/teste/';
+      const swUrl = '/dr-battles/sw.js';
+      const scope = '/dr-battles/';
       
       navigator.serviceWorker.register(swUrl, { scope })
         .then(reg => {
@@ -53,7 +53,7 @@
       const script = document.createElement('script');
       script.type = 'module';
       script.crossOrigin = 'anonymous';
-      script.src = '/teste/assets/index-0TiSySFt.js';
+      script.src = '/dr-battles/assets/index-0TiSySFt.js';
       document.head.appendChild(script);
     }
   </script>
